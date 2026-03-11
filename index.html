@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Happy 1 Month Anniversary</title>
+</head>
+<body>
+    
+</body>
+</html><canvas id="fireworksCanvas"></canvas>
+
+<h1 class="glitter">Happy 1 Month Anniversary, My Love — Mila ❤️ Mathias</h1>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('photos')">Photos</button>
+    <button onclick="showSection('reasons')">Why I Love You</button>
+    <button onclick="showSection('promises')">Promises</button>
+    <button onclick="showSection('surprise')">Surprise</button>
+    <button onclick="showSection('countdownSection')">Countdown</button>
+    <button onclick="toggleNight()">Night Mode</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <p class="glitter">Every moment with you feels magical, Mila & Mathias.</p>
+    <p>Thank you for this beautiful first month together. This is just the beginning of our story.</p>
+    <p>With love, Mila ❤️</p>
+    <audio id="music" loop>
+    <source src="next-to-you.mp3" type="audio/mp3">
+</audio>
+
+<button class="music-button" onclick="document.getElementById('music').play(); this.style.display='none';">
+    🎶 Click to listen to our music,my little bear 💗
+</button>
+</section>
+
+<!-- PHOTOS -->
+<section id="photos">
+    <h2 class="glitter">Our Memories — Mila & Mathias</h2>
+    <div class="photos-container">
+        <div class="frame"><img src="photo1.jpg" alt="Mila & Mathias Photo 1"></div>
+        <div class="frame"><img src="photo2.jpg" alt="Mila & Mathias Photo 2"></div>
+        <div class="frame"><img src="photo3.jpg" alt="Mila & Mathias Photo 3"></div>
+        <div class="frame"><img src="photo4.jpg" alt="Mila & Mathias Photo 4"></div>
+        <div class="frame"><img src="photo5.jpg" alt="Mila & Mathias Photo 5"></div>
+        <div class="frame"><img src="PHOTO6.jpg" alt="Mila & Mathias Photo 6"></div>
+    </div>
+    <p>Captured moments that make my heart smile 💕</p>
+</section>
+
+<!-- WHY I LOVE YOU -->
+<section id="reasons">
+    <h2 class="glitter">Why I Love You, Mathias</h2>
+    <p>💗 You make me laugh in the sweetest way.</p>
+    <p>💗 You care about me more than I ever imagined.</p>
+    <p>💗 You make me feel safe, loved, and understood.</p>
+    <p>💗 You are my favorite person, my comfort, my home.</p>
+    <p>💗 You are everything I ever wished for and more.</p>
+     <p>💗 You make me excited for the future in a way I’ve never felt before.</p>
+    <p>— Mila 💞</p>
+</section>
+
+<!-- PROMISES -->
+<section id="promises">
+    <h2 class="glitter">Promises For You, Mathias</h2>
+    <p>💞 I promise to always support your dreams.</p>
+    <p>💞 I promise to listen to you, even in the quiet moments.</p>
+    <p>💞 I promise to hold your hand through good days and bad days.</p>
+    <p>💞 I promise to choose you, again and again, every single day.</p>
+    <p>💞 I promise to love you with all my heart, always.</p>
+    <p>— Mila 💗</p>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise">
+    <h2 class="glitter">Special Surprises for Mila & Mathias</h2>
+    <button class="surprise-btn" onclick="openLetter()">Open the Giant Love Letter</button>
+    <br>
+    <button class="surprise-btn" onclick="explodeHearts()">Heart Explosion</button>
+    <br>
+    <button class="surprise-btn" onclick="startFireworks()">Pink Fireworks</button>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="countdownSection">
+    <h2 class="glitter">Countdown to Our Next Month Together</h2>
+    <p id="countdown"></p>
+    <p>Counting the days until our next chapter together 💞 </p>
+</section>
+
+<!-- GIANT LETTER -->
+<div class="big-letter" id="bigLetter">
+    <h2>To My Love, Mathias 💗</h2>
+    <p>Sometimes I stop and think about how everything started between us — every conversation, every detail, every moment that seemed small but slowly pulled me closer to you in a way I had never felt before. And now, after this first month together, I realize just how much you’ve become a part of me.
+
+You are the calm in the middle of my day, the laughter that escapes without me noticing, and the embrace that always feels like exactly what I need. I love the way you take care of me, the way you look at me, the way you make even the simplest things feel special. With you, everything has more color.
+
+I feel so lucky that our paths crossed — that I found someone so sweet, so genuine, so completely you. This first month by your side has been light, intense, beautiful… it has been ours. And I can’t wait for everything we’re still going to live, build, and discover together.
+
+I love you with everything I am, Mathias. Today, tomorrow, and always.
+
+          
+    </p>
+    <p>Forever yours, Mila ❤️</p>
+    <button class="close-btn" onclick="closeLetter()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
